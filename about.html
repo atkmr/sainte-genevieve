@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Sainte-Geneviève</title>
+<meta name="description" content="Sainte-Geneviève publishes unfettered, stream-of-consciousness writing in any language, digitally and in print.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{background:#ffffff}
+body{margin:0;background:#ffffff;color:#111111;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:12px;line-height:1.4;letter-spacing:-0.04em}
+a{color:#111111;text-decoration:none;text-underline-offset:3px}
+a:hover{color:#6a6a6a}
+p{margin:0 0 18px}
+ul{margin:0 0 18px;padding:0;list-style:none}
+ul li::before{content:"– "}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:44px 96px;padding:56px 28px 88px max(28px,calc((100vw - 1192px) * 0.4));align-items:start}
+.col-l{grid-column:1;grid-row:1 / span 2;width:220px}
+.col-m{grid-column:2;grid-row:1;max-width:820px}
+.col-r{grid-column:2;grid-row:2;max-width:640px}
+.col-l,.col-m,.col-r{min-width:0}
+.logo{display:block;margin:0 0 40px}
+.logo img{display:block;width:180px;max-width:100%;height:auto}
+.navgrp{margin-bottom:20px}
+.navgrp a{display:block;padding:1px 0;min-height:20px}
+.navgrp a.active{text-decoration:underline}
+.col-m{display:flex;flex-direction:column;gap:52px}
+figure{margin:0}
+.art{display:block;margin:0 auto;max-width:min(100%,520px);max-height:70vh;width:auto;height:auto}
+.credit{display:block;margin-top:10px;text-align:center}
+.credit+figcaption{margin-top:28px}
+figcaption{margin-top:10px}
+figcaption span{display:block}
+.head{margin-bottom:24px}
+.cta{text-decoration:underline}
+[hidden]{display:none!important}
+@media (max-width:700px){.col-l{width:auto}.layout{grid-template-columns:minmax(0,1fr);gap:28px;padding:20px 16px 64px}.col-l,.col-m,.col-r{grid-column:1;grid-row:auto}.logo{margin-bottom:18px}.logo img{width:220px}nav{display:flex;flex-wrap:wrap;gap:4px 28px}.navgrp{display:flex;flex-wrap:wrap;gap:0 16px;margin-bottom:0}}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<aside class="col-l">
+<a class="logo" href="/" aria-label="Sainte-Geneviève, home"><img src="/logo.png" alt="Sainte-Geneviève"></a>
+<nav aria-label="Main">
+<div class="navgrp">
+<a href="/">Home</a>
+<a class="active" aria-current="page" href="/about">About</a>
+<a href="/archive">Archive</a>
+<a href="/submit">Submit</a>
+</div>
+<div class="navgrp">
+<a href="https://www.instagram.com/saintegenevievepress/" target="_blank" rel="noopener">Instagram</a>
+<a href="mailto:contact@sainte-genevieve.press">Contact</a>
+</div>
+</nav>
+</aside>
+
+<main class="col-m">
+<figure>
+<img class="art" src="/beardsley-two-angels.jpg" alt="Pen drawing of two haloed angels in a flowering wood">
+<span class="credit">Aubrey Beardsley, <i>Two Angels</i>, 1892–98</span>
+</figure>
+</main>
+
+<section class="col-r" aria-label="Text">
+
+<div>
+<p class="head">About</p>
+<p>Sainte-Geneviève publishes unfettered, stream-of-consciousness fiction, nonfiction, and prose poetry. We view the publishing of this type of writing as a validation of personal truth, in reference to Saint Geneviève’s vindication. For this reason, our editing ethos is as restrained as possible.</p>
+<p>Work in any language is welcome and will appear beside its translation. See our <a class="cta" href="/submit">submissions page</a> for further guidelines.</p>
+<p>Edited by Kristil Rabideau (BA, Columbia University; MA, Uppsala University). Kristil has spent ten years editing a literary magazine and working in marketing in New York, Paris, and Sweden. She pays particular attention to the nuances of promoting Sainte-Geneviève’s works while allowing their writers to remain anonymous.</p>
+</div>
+
+</section>
+</div>
+
+</body>
+</html>

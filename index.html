@@ -2,10 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Old links such as /#submit go to the new pages */
+if (/^#(about|archive|submit)$/.test(location.hash)) location.replace('/' + location.hash.slice(1));
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sainte-Geneviève</title>
 <meta name="description" content="Sainte-Geneviève publishes unfettered, stream-of-consciousness writing in any language, digitally and in print.">
-<link rel="icon" href="favicon.png">
+<link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
@@ -45,13 +49,12 @@ figcaption span{display:block}
 <div class="layout">
 
 <aside class="col-l">
-<a class="logo" href="#home" aria-label="Sainte-Geneviève, home"><img src="logo.png" alt="Sainte-Geneviève"></a>
+<a class="logo" href="/" aria-label="Sainte-Geneviève, home"><img src="/logo.png" alt="Sainte-Geneviève"></a>
 <nav aria-label="Main">
 <div class="navgrp">
-<a href="#home" data-link="home" id="home-link">Home</a>
-<a href="#about" data-link="about">About</a>
-<a href="#archive" data-link="archive">Archive</a>
-<a href="#submit" data-link="submit">Submit</a>
+<a href="/about">About</a>
+<a href="/archive">Archive</a>
+<a href="/submit">Submit</a>
 </div>
 <div class="navgrp">
 <a href="https://www.instagram.com/saintegenevievepress/" target="_blank" rel="noopener">Instagram</a>
@@ -61,79 +64,21 @@ figcaption span{display:block}
 </aside>
 
 <main class="col-m">
-<figure data-view="home">
-<img class="art" src="beardsley-litany-magdalen.jpg" alt="Pen drawing of Mary Magdalen kneeling among figures beneath an arch">
+<figure>
+<img class="art" src="/beardsley-litany-magdalen.jpg" alt="Pen drawing of Mary Magdalen kneeling among figures beneath an arch">
 <span class="credit">Aubrey Beardsley, <i>The Litany of Mary Magdalen</i>, 1891</span>
 <figcaption>Edition <i>No. 01</i> coming soon<span>Publishing digitally and in print</span></figcaption>
-</figure>
-<figure data-view="about">
-<img class="art" src="beardsley-two-angels.jpg" alt="Pen drawing of two haloed angels in a flowering wood">
-<span class="credit">Aubrey Beardsley, <i>Two Angels</i>, 1892–98</span>
-</figure>
-<figure data-view="archive">
-<img class="art" src="beardsley-the-toilet.jpg" alt="Pen drawing of a lady at her dressing table attended by a maid">
-<span class="credit">Aubrey Beardsley, <i>The Toilet</i>, from <i>The Rape of the Lock</i>, c. 1896</span>
-<figcaption>First archived edition coming soon<span>Publishing digitally and in print</span></figcaption>
-</figure>
-<figure data-view="submit">
-<img class="art" src="beardsley-virgilius.jpg" alt="Pen drawing of a sorcerer in a patterned black robe holding an open book">
-<span class="credit">Aubrey Beardsley, <i>Virgilius the Sorcerer</i>, c. 1893</span>
 </figure>
 </main>
 
 <section class="col-r" aria-label="Text">
 
-<div data-view="home">
-<p><a class="cta" href="#submit">Sainte-Geneviève is currently accepting submissions →</a></p>
-</div>
-
-<div data-view="about">
-<p class="head">About</p>
-<p>Sainte-Geneviève publishes unfettered, stream-of-consciousness fiction, nonfiction, and prose poetry. We view the publishing of this type of writing as a validation of personal truth, in reference to Saint Geneviève’s vindication. For this reason, our editing ethos is as restrained as possible.</p>
-<p>Work in any language is welcome and will appear beside its translation. See our <a class="cta" href="#submit">submissions page</a> for further guidelines.</p>
-<p>Edited by Kristil Rabideau (BA, Columbia University; MA, Uppsala University). Kristil has spent ten years editing a literary magazine and working in marketing in New York, Paris, and Sweden. She pays particular attention to the nuances of promoting Sainte-Geneviève’s works while allowing their writers to remain anonymous.</p>
-</div>
-
-<div data-view="submit">
-<p class="head">Submit</p>
-<p>We are now reading for No. 01, until February 28, 2027. Work sent after that will be considered for No. 02.</p>
-<ul>
-<li>Free to submit.</li>
-<li>We pay $20 per published piece.</li>
-<li>Up to 3,000 words of prose, or up to 3 prose poems. One submission per writer per issue.</li>
-<li>We aim to reply within 2 weeks of each issue’s closing date, and will let you know if we need longer.</li>
-<li>Simultaneous submissions accepted.</li>
-<li>No previously published work, except on personal blogs or social media.</li>
-<li>Accepted in any language. Our team can translate between English and French, but we require a translation for all other languages.</li>
-<li>No AI-generated pieces or translations.</li>
-<li>Published under a pseudonym unless you ask to be named.</li>
-<li>We ask for first publication rights and permission to keep the piece in our archive.</li>
-</ul>
-<p>We particularly welcome writers from crisis zones, disadvantaged backgrounds, and communities underrepresented in publishing.</p>
-<p>Send your work to <a class="cta" href="mailto:submissions@sainte-genevieve.press">submissions@sainte-genevieve.press</a>, titled “Sainte-Geneviève Submission.”</p>
+<div>
+<p><a class="cta" href="/submit">Sainte-Geneviève is currently accepting submissions →</a></p>
 </div>
 
 </section>
 </div>
 
-<script>
-(function () {
-  var views = ['home', 'archive', 'about', 'submit'];
-  function render() {
-    var v = location.hash.replace('#', '');
-    if (views.indexOf(v) === -1) v = 'home';
-    document.querySelectorAll('[data-view]').forEach(function (el) {
-      el.hidden = el.getAttribute('data-view').split(' ').indexOf(v) === -1;
-    });
-    document.querySelectorAll('[data-link]').forEach(function (el) {
-      el.classList.toggle('active', el.getAttribute('data-link') === v && v !== 'home');
-    });
-    document.getElementById('home-link').hidden = v === 'home';
-    window.scrollTo(0, 0);
-  }
-  window.addEventListener('hashchange', render);
-  render();
-})();
-</script>
 </body>
 </html>
